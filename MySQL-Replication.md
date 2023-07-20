@@ -69,7 +69,7 @@ cat prep_replica | mysql -hlocalhost -uroot -p
 ---
 ## Specific Source-Replica Setup:
 ### Helper Scripts:
-> view `replica_user`, `source_replica`, `prep_replica` **SQL** files for creating db users, creating source db; and populating the db with some records.  
+> view `replica_user`, `source_replica`, `prep_replica` on this directory: [`0x14-mysql`](https://github.com/janymuong/alx-system_engineering-devops/blob/main/0x14-mysql/). This are **SQL** files for creating db users, creating source db; and populating the db with some records.  
 
 ### Firewall TCP rules:
 > Configure ufw on server 1 to allow connection from server 2. This is required for the replication:
