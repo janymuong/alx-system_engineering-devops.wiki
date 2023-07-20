@@ -1,7 +1,7 @@
 # MySQL: Database Backup and Replication
 
 <div align="center">
-    <img src="./img/stuff_gif.gif" height="300" width="700" />
+    <img src="./0x14-mysql/img/stuff_gif.gif" height="300" width="700" />
 </div>
 
 ---
